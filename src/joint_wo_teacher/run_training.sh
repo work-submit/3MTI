@@ -1,0 +1,20 @@
+accelerate launch --mixed_precision=bf16 train_BeyFusion.py \
+    --output_dir="Model weights save path" \
+    --dataset_path="./data/joint_wo_fusion_target.json" \
+    --wo_fusion_target \
+    --max_train_steps 20000 \
+    --resolution=512 --learning_rate 2e-5 \
+    --train_batch_size=4 --dataloader_num_workers 0 \
+    --enable_xformers_memory_efficient_attention \
+    --checkpointing_steps=2000 --eval_freq 2000 --viz_freq 10000 \
+    --lambda_fusion_rgb_l2 1.0 \
+    --lambda_fusion_ir_l2 10.0 \
+    --lambda_fusion_intensity 10.0 \
+    --lambda_fusion_lpips 1.0 \
+    --lambda_fusion_color 1.0 \
+    --lambda_fusion_identity 1.0 \
+    --lambda_l2_sr 10.0 \
+    --lambda_lpips 1.0 \
+    --tracker_project_name "difix" \
+    --tracker_run_name "joint_fu_aligned_ir_mask" \
+    --timestep 199 --mv_unet
