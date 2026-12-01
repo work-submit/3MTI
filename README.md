@@ -14,7 +14,11 @@ Authors: [Minchong Chen](https://scholar.google.com.hk/citations?hl=zh-CN&user=U
 
 ## 📌Downstream Pedestrian Detection
 <p align="center">
-<img src="fig/Detection.png" width="600" alt="Pedestrian detection results">
+<img src="fig/CDD_detect.png" width="600" alt="Pedestrian detection results">
+</p>
+
+<p align="center">
+<img src="fig/COPDR_detect.png" width="600" alt="Pedestrian detection results">
 </p>
 
 Our datasets used for training and validation are available at [pretrained weights and data](https://pan.sjtu.edu.cn/web/share/365c881396aeeafd63269b1ca4ca1f6f).
